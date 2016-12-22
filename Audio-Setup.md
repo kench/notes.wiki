@@ -1,8 +1,16 @@
 If you're reading this, you're probably curious about my personal audio setup.
 
-I'm currently using the following:
+# Hardware
 
-* Focusrite Scarlett 2i4 USB audio interface
-* Audio-Technica AT2020 XLR condenser microphone
+## Current Setup
 
-You'll also need an XLR cable (to connect the microphone to the audio interface).  Remember to press the 48V button to supply phantom power to the microphone - it won't work without it!
+### Hardware
+
+* Focusrite Scarlett 2i4 USB audio interface ([B&H](https://www.bhphotovideo.com/c/product/1251657-REG/Scarlett_2i4_USB_Audio_Interface_2nd), [Amazon.com](https://www.amazon.com/dp/B01E6T50LY))
+* Audio-Technica AT2020 XLR condenser microphone ([B&H](https://www.bhphotovideo.com/c/product/356521-REG/AT2020_Cardioid_Condenser_Microphone), [Amazon.com](https://www.amazon.com/dp/B0006H92QK))
+* NEEWER microphone stand ([Amazon.com](https://www.amazon.com/gp/product/B00DY1F2CS/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1))
+* BTOOP shock mount with pop filter ([Amazon.com](https://www.amazon.com/gp/product/B01LY7QM1N/))
+
+### Notes
+
+You'll also need an XLR cable (to connect the microphone to the audio interface).  Remember to press the 48V button to supply phantom power to the microphone - it won't work without it!  The NEEWER microphone stand has an adapter that you'll need to remove from the included microphone holder - use a quarter to remove it.
