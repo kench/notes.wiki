@@ -4,7 +4,6 @@ If you're reading this, you're probably curious about my personal audio setup.
 ## Shopping List
 
 * New DSLR (Nikon D3000 -> ?)
-* [Magewell USB Capture HDMI](http://www.magewell.com/usb-capture-hdmi)
 * [Sennheiser AVX wireless microphone system](https://en-us.sennheiser.com/avx)
 
 ## Current Setup
@@ -13,10 +12,8 @@ If you're reading this, you're probably curious about my personal audio setup.
 
 #### Video
 
-* Blackmagic Decklink Mini Recorder - _I no longer recommend it._  There are audio sampling (?) issue that appear mid-broadcast when capturing gameplay from a Nintendo Switch.
-    - **Example:** https://www.twitch.tv/videos/129633274?t=38m04s
-    - Changing the audio bitrate (44.1khz -> 48khz) (suggested by Matt) or the audio output (DirectSound -> WaveOut) (suggested by tashnarr) in OBS didn't work.
-    - Updating the Blackmagic Desktop Video drivers (10.6.6 -> 10.8.5) didn't work.
+* [Magewell USB Capture HDMI](http://www.magewell.com/usb-capture-hdmi)
+
 
 #### Audio
 
@@ -32,6 +29,13 @@ You'll also need an XLR cable (to connect the microphone to the audio interface)
 ## Other/Alternative Setups
 
 ### Hardware
+
+#### Video
+
+* Blackmagic Decklink Mini Recorder - _I no longer recommend it._  There are audio sampling (?) issue that appear mid-broadcast when capturing gameplay from a Nintendo Switch.
+    - **Example:** https://www.twitch.tv/videos/129633274?t=38m04s
+    - Changing the audio bitrate (44.1khz -> 48khz) (suggested by Matt) or the audio output (DirectSound -> WaveOut) (suggested by tashnarr) in OBS didn't work.
+    - Updating the Blackmagic Desktop Video drivers (10.6.6 -> 10.8.5) didn't work.
 
 #### Audio
 
