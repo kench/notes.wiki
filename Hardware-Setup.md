@@ -4,9 +4,9 @@ If you're reading this, you're probably curious about my personal audio setup.
 ## Shopping List
 
 * New DSLR (Nikon D3000 -> ?)
-* Wireless microphone system
-** [Sennheiser AVX wireless microphone system](https://en-us.sennheiser.com/avx)
-** [Sennheiser ew-G3](https://en-us.sennheiser.com/wireless-clip-on-lavalier-microphone-set-presentation-ew-100-eng-g3)
+* Wireless microphone system (options)
+    - [Sennheiser AVX wireless microphone system](https://en-us.sennheiser.com/avx)
+    - [Sennheiser ew-G3](https://en-us.sennheiser.com/wireless-clip-on-lavalier-microphone-set-presentation-ew-100-eng-g3)
 
 ## Current Setup
 
@@ -34,7 +34,7 @@ You'll also need an XLR cable (to connect the microphone to the audio interface)
 
 #### Video
 
-* Blackmagic Decklink Mini Recorder - _I no longer recommend it._  There are audio sampling (?) issue that appear mid-broadcast when capturing gameplay from a Nintendo Switch.
+* Blackmagic Decklink Mini Recorder - **Not recommended.**  There are audio sampling (?) issue that appear mid-broadcast when capturing gameplay from a Nintendo Switch.
     - **Example:** https://www.twitch.tv/videos/129633274?t=38m04s
     - Changing the audio bitrate (44.1khz -> 48khz) (suggested by Matt) or the audio output (DirectSound -> WaveOut) (suggested by tashnarr) in OBS didn't work.
     - Updating the Blackmagic Desktop Video drivers (10.6.6 -> 10.8.5) didn't work.
@@ -43,3 +43,4 @@ You'll also need an XLR cable (to connect the microphone to the audio interface)
 
 * Yamaha MG10XU mixer (recommended by DanieltheDemon)
 * Rode NT1 Kit (recommended by DanieltheDemon and UPACJames)
+* Blue Yeti (widely-suggested starter USB microphone) - it's ok
