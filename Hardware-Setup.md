@@ -4,7 +4,9 @@ If you're reading this, you're probably curious about my personal audio setup.
 ## Shopping List
 
 * New DSLR (Nikon D3000 -> ?)
-* [Sennheiser AVX wireless microphone system](https://en-us.sennheiser.com/avx)
+* Wireless microphone system
+** [Sennheiser AVX wireless microphone system](https://en-us.sennheiser.com/avx)
+** [Sennheiser ew-G3](https://en-us.sennheiser.com/wireless-clip-on-lavalier-microphone-set-presentation-ew-100-eng-g3)
 
 ## Current Setup
 
