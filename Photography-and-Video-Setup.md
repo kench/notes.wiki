@@ -14,7 +14,7 @@
 
 * Nikon D750
 * Lenses
-** _Currently using the Nikon DX lenses under old setup_
+    * _Currently using the Nikon DX lenses under old setup_
 * Manfrotto BeFree Aluminum Tripod (MKBFRA4-BH)
 * Manfrotto Aluminum Monopod (MMC3-01)
 
