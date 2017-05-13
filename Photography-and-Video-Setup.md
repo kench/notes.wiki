@@ -23,6 +23,6 @@
 ## Photography
 
 * Nikon D3000
-** Nikon 55-200mm f/4-5.6G ED IF AF-S DX VR
-** Nikon 35mm f/1.8G AF-S DX
-** Nikon 18-55mm AF-S DX VR
+    * Nikon 55-200mm f/4-5.6G ED IF AF-S DX VR
+    * Nikon 35mm f/1.8G AF-S DX
+    * Nikon 18-55mm AF-S DX VR
