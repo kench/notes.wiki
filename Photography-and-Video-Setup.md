@@ -1,12 +1,17 @@
 # Shopping list
 
-* Cable release for Nikon D750
+* Cable release for Nikon D750 (wired + wireless)
+    * Wireless: https://www.bhphotovideo.com/c/product/753842-REG/Vello_RWII_N_FreeWave_Plus_Wireless_Remote.html
 * Camera strap
 * Lens (?)
 * UV filter
 * ND filter
 * Lens cleaner
 * Shoe-mount level
+* Screen protector for Nikon D750
+    * https://www.bhphotovideo.com/c/product/1190826-REG/vello_spso_nd750_snap_on_glass_lcd_screen.html
+* Camera bag
+    * Vanguard The Heralder 38 Bag - https://www.bhphotovideo.com/c/product/835463-REG/Vanguard_HERALDER_38_The_Heralder_38_Bag.html
 
 # Current setup
 
