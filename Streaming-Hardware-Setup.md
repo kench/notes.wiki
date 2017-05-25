@@ -33,13 +33,7 @@ You'll also need an XLR cable (to connect the microphone to the audio interface)
 
 #### Video
 
-* Blackmagic Decklink Mini Recorder - **Not recommended.**  There is an audio sampling (?) issue that appear mid-broadcast when capturing gameplay from a Nintendo Switch.
-    - **Example:** https://www.twitch.tv/videos/129633274?t=38m04s
-    - Changing the audio bitrate (44.1khz -> 48khz) (suggested by Matt) or the audio output (DirectSound -> WaveOut) (suggested by tashnarr) in OBS didn't work.
-    - Updating the Blackmagic Desktop Video drivers (10.6.6 -> 10.8.5) didn't work.
-    - Updating the Blackmagic Desktop Video drivers (10.8.5 -> 10.9) didn't work either.
-        - Also, Windows 10 Creators update was installed before the 10.9 update.
-        - **Example:** https://www.twitch.tv/videos/146059732?t=29m14s
+* Blackmagic Decklink Mini Recorder - **Not recommended.**  [Currently Troubleshooting](https://github.com/kench/notes/wiki/Blackmagic-Decklink-Notes)
 
 #### Audio
 
