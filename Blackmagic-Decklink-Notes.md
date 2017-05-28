@@ -2,7 +2,7 @@ I'm keeping track of notes related to my Blackmagic Decklink Mini Recorder.
 
 * There is an audio sampling/crackling (?) issue that appears mid-broadcast (after around 30 seconds) when capturing gameplay from a Nintendo Switch.
     - **Example:** https://www.twitch.tv/videos/129633274?t=38m04s
-    - Changing the audio bitrate (44.1khz -> 48khz) (suggested by Matt) or the audio output (DirectSound -> WaveOut) (suggested by tashnarr) in OBS didn't work.
+    - Changing the audio bitrate (44.1khz -> 48khz) (suggested by Matt@RPI TV) or the audio output (DirectSound -> WaveOut) (suggested by tashnarr on Twitch) in OBS didn't work.
     - Updating the Blackmagic Desktop Video drivers (10.6.6 -> 10.8.5) didn't work.
     - Updating the Blackmagic Desktop Video drivers (10.8.5 -> 10.9) didn't work either.
         - Also, Windows 10 Creators update was installed before the 10.9 update.
