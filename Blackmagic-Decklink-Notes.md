@@ -7,7 +7,8 @@ I'm keeping track of notes related to my Blackmagic Decklink Mini Recorder.
     - Updating the Blackmagic Desktop Video drivers (10.8.5 -> 10.9) didn't work either.
         - Also, Windows 10 Creators update was installed before the 10.9 update.
         - **Example:** https://www.twitch.tv/videos/146059732?t=29m14s
-* I reached out to Blackmagic support (Blackmagic Case #NFZ-192-32977)
+* I reached out to Blackmagic support (Blackmagic support case #NFZ-192-32977)
     - Blackmagic wants to see if the issue can be reproduced using their Media Express software.
+        - Able to reproduce with Blackmagic Media Express 10.9.
     - Blackmagic also wants to know if this issue occurs with other sources.
-        - Will test with a Sony PlayStation 4
+        - Unable to reproduce with OBS Studio and Sony PlayStation 4
