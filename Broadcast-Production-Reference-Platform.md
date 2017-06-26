@@ -2,7 +2,7 @@
 
 # Rationale
 
-Use dedicated hardware for keying.  Hardware-based keying is more reliable (aka, doesn't crash) and is used in professional broadcast setups.
+Bring professional-quality hardware at a relatively reasonable price.  Use dedicated hardware for keying.  Hardware-based keying is more reliable (aka, doesn't crash) and is used in professional broadcast setups.
 
 # Tenets
 
