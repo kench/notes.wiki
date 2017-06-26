@@ -26,7 +26,7 @@ Bring your own streaming PC and capture card (recommendation coming soon).
 
 _The bare essentials.  Relatively cheap.  No 4K.  Bring your own computer and monitors._
 
-* **Rack:** [SKB Injection-Molded 2 RU Studio Flyer Rack Case](https://www.bhphotovideo.com/c/product/1315906-REG/skb_1skb_isf2u_injection_molded_2u_studio.html)
+* **Rack:** [SKB 1SKB-R6W 6U Roto Rolling Rack](https://www.bhphotovideo.com/c/product/684676-REG/SKB_1SKB_R6W_1SKB_R6W_6U_Roto_Rolling.html)
 * **Video Switcher:** [ATEM Television Studio HD](https://www.blackmagicdesign.com/products/atemtelevisionstudiohd/techspecs#W-APS-08)
 * **Recorder:** [HyperDeck Studio Mini](https://www.blackmagicdesign.com/products/hyperdeckstudiomini/techspecs)
 
@@ -36,7 +36,7 @@ _The bare essentials.  Relatively cheap.  No 4K.  Bring your own computer and mo
 
 _The bare essentials, but in 4K.  Bring your own computer and monitors._
 
-* **Rack:** [SKB Injection-Molded 2 RU Studio Flyer Rack Case](https://www.bhphotovideo.com/c/product/1315906-REG/skb_1skb_isf2u_injection_molded_2u_studio.html)
+* **Rack:** [SKB 1SKB-R6W 6U Roto Rolling Rack](https://www.bhphotovideo.com/c/product/684676-REG/SKB_1SKB_R6W_1SKB_R6W_6U_Roto_Rolling.html)
 * **Video Switcher:** [ATEM 1 M/E Production Studio 4K](https://www.blackmagicdesign.com/products/atem/techspecs/W-APS-03)
 * **Recorder:** [HyperDeck Studio Pro](https://www.blackmagicdesign.com/products/hyperdeckstudio/techspecs/W-HYD-03)
 
