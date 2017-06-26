@@ -25,7 +25,7 @@ The broadcast production reference platform (BPRP) is a portable development and
 _The bare essentials.  Relatively cheap.  No 4K.  Bring your own computer and monitors._
 
 * **Rack:** [SKB Injection-Molded 2 RU Studio Flyer Rack Case](https://www.bhphotovideo.com/c/product/1315906-REG/skb_1skb_isf2u_injection_molded_2u_studio.html)
-* **Video Switcher:** [ATEM 1 M/E Production Studio 4K](https://www.blackmagicdesign.com/products/atem/techspecs/W-APS-03)
+* **Video Switcher:** [ATEM Television Studio HD](https://www.blackmagicdesign.com/products/atemtelevisionstudiohd/techspecs#W-APS-08)
 * **Recorder:** [HyperDeck Studio Mini](https://www.blackmagicdesign.com/products/hyperdeckstudiomini/techspecs)
 
 **Notes:** This specific video switcher and recorder combination occupies 1RU.
