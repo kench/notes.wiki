@@ -13,6 +13,8 @@ The broadcast production reference platform (BPRP) is a portable development and
 * All BPRPs are capable of low-latency monitoring of sources - this is important for video games
 * Graphics rendering is done on a separate computer connected to the switcher's linear keyer using two SDI cables (key and fill)
 
+Bring your own streaming PC and capture card (recommendation coming soon).
+
 # Parts List
 
 ## HD Graphics Computer
