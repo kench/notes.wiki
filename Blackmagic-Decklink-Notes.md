@@ -12,3 +12,4 @@ I'm keeping track of notes related to my Blackmagic Decklink Mini Recorder.
         - Able to reproduce with Blackmagic Media Express 10.9.
     - Blackmagic also wants to know if this issue occurs with other sources.
         - Unable to reproduce with OBS Studio and Sony PlayStation 4
+* **Outcome:** Escalated to Blackmagic Design engineering.  Keep an eye out for driver updates.
