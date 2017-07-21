@@ -2,6 +2,8 @@ _Note: These are just notes on how to process RAW photos on the command line._
 
 # Converting RAW to JPEG with Display P3 color profile
 
+**Note:** This doesn't work.  Try http://ufraw.sourceforge.net/ instead?
+
 1. Acquire Display P3 color profile
     * _Download:_ http://www.astramael.com/
 2. Convert NEF to JPEG.
