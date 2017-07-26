@@ -7,7 +7,7 @@ This wiki will eventually contain instructions for backing up SD cards and other
 * B2
 * DynamoDB - file hashes
 
-# Backing up files to B2
+# Backing up files to the cloud
 
 Instructions: https://rclone.org/commands/rclone_copy/
 
