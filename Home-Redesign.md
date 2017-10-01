@@ -2,17 +2,31 @@
 
 ## Audio/Video
 
-* Any video source in the living room can be sent to the home theater system on the east wall or the computer on the west wall.
+* Support at least two video outputs
+    * HDMI capture card (west wall)
+    * Living room 4K television (east wall)
+* 4K ready
+    * Adding support for 4K should not involve rewiring (modification of living room cable runs)
+    * Current HDMI video sources are not 4K - expect that to change over time
+* Programmatic control of HDMI switcher
+    * Switcher should have RS-232 ports as a minimum.
+    * TCP/IP control is a nice to have
+    * Alexa support
+        * Native Alexa support is a nice to have
+        * Otherwise, custom skill is nice too.
 * Extending the system (number of sources) should not involve extensive rewiring/new cable runs across the living room.
 * Support a growing number of HDMI video sources
     * SNES Classic
     * NES Classic
-    * Nintendo Switch dock
+    * Nintendo Switch
     * Wii U
     * Playstation 4
     * Xbox One
     * PC (west wall)
     * Home entertainment system (east wall)
+        * TiVo
+        * Steam Link
+        * Fire TV
 ## Power
 
 * Fix wall-wart problem
