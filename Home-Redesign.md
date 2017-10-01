@@ -45,3 +45,10 @@
 * 10GbE core network
     * Both desktops are connected to a 10Gb core switch.
     * [New home network core switch?](https://www.ubnt.com/edgemax/edgeswitch-12f/)
+
+# Current setup
+
+## Home entertainment system
+
+* Samsung UN55JU6500
+* Onkyo TX-NR545
