@@ -11,3 +11,5 @@
     * Xbox One
     * PC (west wall)
     * Home entertainment system (east wall)
+* Better surge protection
+    * Replace surge protectors with [something like this](https://www.amazon.com/Tripp-Lite-Outlet-Cabinet-PS2408/dp/B00005111L/).
