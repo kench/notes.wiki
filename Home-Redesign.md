@@ -35,7 +35,7 @@
 ## Network
 
 * VoIP <-> POTS network
-    * Local 206 area code phone number required for condominium call box
+    * Local 206 area code phone number required for call box
     * Current system: OBi200 using Flowroute
     * Connect POTS devices
         * Panasonic cordless phone system
@@ -44,7 +44,7 @@
     
 * 10GbE core network
     * Both desktops are connected to a 10Gb core switch.
-    * [New home network core switch?](https://www.ubnt.com/edgemax/edgeswitch-12f/)
+    * **Proposed new switch:** [EdgeSwitch 16 XG](https://www.ubnt.com/edgemax/edgeswitch-16-xg/)
 
 # Current setup
 
