@@ -11,11 +11,9 @@
 * Programmatic control of HDMI switcher
     * Switcher should have RS-232 ports as a minimum.
     * TCP/IP control is a nice to have
-    * Alexa support
-        * Native Alexa support is a nice to have
-        * Otherwise, custom skill is nice too.
+    * Alexa support (nice to have)
 * Extending the system (number of sources) should not involve extensive rewiring/new cable runs across the living room.
-* Support a growing number of HDMI video sources
+* Support a growing number of HDMI video sources (does not need to be all connected)
     * SNES Classic
     * NES Classic
     * Nintendo Switch
