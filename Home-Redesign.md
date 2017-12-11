@@ -1,5 +1,15 @@
 # Goals
 
+# Cable Organization
+
+* vertical wall racks
+* west wall
+    * [3U wall-mount rack](https://www.amazon.com/dp/B001YI12A4)
+    * [surge protector](https://www.amazon.com/dp/B00077INZU)
+    * network switch (?)
+    * fiber patch panel (?)
+   
+
 ## Audio/Video
 
 * Support at least two video outputs
