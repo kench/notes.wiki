@@ -9,7 +9,10 @@ Kenley's portable camera rig.  More to come. Details and setup guide to come.
     * JVC GY-HM170UA AC adapter
     * JVC QAN0067-003 Microphone
     * Blackmagic Design Micro Converter HDMI to SDI
+    * Dracast CamLux SMD Pro On-Camera Light
     * Micro-USB cable (for converter)
+    * Core SWX GP-S V-Mount Plate
+* Magnus VT-4000 Tripod
 * Broadcast battery (Core SWX Nano)
 * 1 x Dracast LED500 kit
     * 1 x Dracast LED500 light
