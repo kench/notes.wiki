@@ -23,6 +23,7 @@ Kenley's portable camera rig.  More to come. Details and setup guide to come.
 * HDMI <-> SDI converters
     * 3 x Blackmagic Design Micro Converter SDI to HDMI
     * 4 x Blackmagic Design USB Power Supply
+    * 4 x HDMI cable
     * 3 x SDI cable
 * Sennheiser wireless lav mic kit
 * 1 x XLR cable
@@ -35,3 +36,6 @@ Kenley's portable camera rig.  More to come. Details and setup guide to come.
 Charge batteries:
 * BN-VF823 (JVC battery)
 * Core SWX Nano
+
+## Setup
+
