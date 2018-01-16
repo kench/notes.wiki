@@ -5,7 +5,10 @@ Kenley's portable camera rig.  More to come. Details and setup guide to come.
 # Packing List
 
 * Laptop
+    * Laptop (Apple MacBook Pro)
     * Elgato Cam Link (USB 3.0 capture card)
+    * Thundebolt <-> Ethernet adapter
+    * Ethernet cable (just in case)
 * Video camera bag
     * JVC GY-HM170UA video camera
     * JVC GY-HM170UA AC adapter
