@@ -61,3 +61,6 @@ Charge batteries:
 
 ## Setup
 
+* Ensure that camera is configured to record and output at 60p.
+    * Camera default after resetting is 59i, which a lot of capture cards cannot handle correctly.
+    * Follow instructions on pages 109 and 115 of the [JVC GY-HM170U manual](http://pro.jvc.com/pro/attributes/4k/manual/GY-HM200_170EN.pdf) to set camera resolution to *1920x1080* and frame-rate to *60p*
