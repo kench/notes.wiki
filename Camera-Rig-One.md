@@ -55,6 +55,13 @@ Kenley's portable camera rig.  More to come. Details and setup guide to come.
 
 ## Day Zero
 
+### Site Survey
+* Evaluate potential camera positions
+    * Identify runs for power, video, audio, and network.
+* Identify locations of power outlets and wired network/internet drops
+    * Perform internet speed tests and record upload/download speeds.
+
+### Equipment Preparation
 Charge batteries:
 * BN-VF823 (JVC battery)
 * Core SWX Nano
