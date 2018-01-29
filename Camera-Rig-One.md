@@ -14,7 +14,8 @@ Kenley's portable camera rig.  More to come. Details and setup guide to come.
 
 ## Audio
 * Sennheiser wireless lav mic kit
-
+* Audio mixer - not included
+    * For SOBA, Gameworks has a mixer that can be used.
 
 ## Camera
 * Video camera bag
@@ -50,12 +51,17 @@ Kenley's portable camera rig.  More to come. Details and setup guide to come.
 * Gaff tape
 * USB AC adapter
 * Power strip
+* Power extension cable (not included)
+    * For SOBA @ Gameworks, obtain extension cable from venue staff
 
 # Preparation
 
 ## Day Zero
 
 ### Site Survey
+
+**Note:** For new locations only.
+
 * Evaluate potential camera positions
     * Identify runs for power, video, audio, and network.
 * Identify locations of power outlets and wired network/internet drops
