@@ -24,21 +24,21 @@ Bring your own streaming PC and capture card (recommendation coming soon).
 
 ## BPRP Core
 
-_The bare essentials.  Relatively cheap.  No 4K.  Bring your own computer and monitors._
+_The bare essentials.  Relatively cheap.  No 4K recording.  Bring your own computer and monitors._
 
 * **Rack:** [SKB 1SKB-R6W 6U Roto Rolling Rack](https://www.bhphotovideo.com/c/product/684676-REG/SKB_1SKB_R6W_1SKB_R6W_6U_Roto_Rolling.html)
-* **Video Switcher:** [ATEM Television Studio HD](https://www.blackmagicdesign.com/products/atemtelevisionstudiohd/techspecs#W-APS-08)
+* **Video Switcher:** [ATEM Television Studio HD 4K](https://www.blackmagicdesign.com/products/atemtelevisionstudio/techspecs/W-APS-11)
 * **Recorder:** [HyperDeck Studio Mini](https://www.blackmagicdesign.com/products/hyperdeckstudiomini/techspecs)
 
-**Notes:** This specific video switcher and recorder combination occupies 1RU.
 
 ## BPRP Basic
 
 _The bare essentials, but in 4K.  Bring your own computer and monitors._
 
 * **Rack:** [SKB 1SKB-R6W 6U Roto Rolling Rack](https://www.bhphotovideo.com/c/product/684676-REG/SKB_1SKB_R6W_1SKB_R6W_6U_Roto_Rolling.html)
-* **Video Switcher:** [ATEM 1 M/E Production Studio 4K](https://www.blackmagicdesign.com/products/atem/techspecs/W-APS-03)
+* **Video Switcher:** [ATEM Television Studio HD 4K](https://www.blackmagicdesign.com/products/atemtelevisionstudio/techspecs/W-APS-11)
 * **Recorder:** [HyperDeck Studio Pro](https://www.blackmagicdesign.com/products/hyperdeckstudio/techspecs/W-HYD-03)
+* **SDI Router:** [Smart Videohub CleanSwitch 12x12](https://www.blackmagicdesign.com/products/smartvideohub/techspecs/W-VHS-05)
 
 
 ## BPRP Deluxe
