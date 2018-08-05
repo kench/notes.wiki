@@ -72,7 +72,7 @@ root@unifi-controller:~#
 ** isrgrootx1.pem
 ** letsencryptauthorityx3.pem
 * `cd /usr/lib/unifi/`
-* `java -jar lib/ace.jar import_cert /etc/letsencrypt/live/unifi-controller.kenley.tv/fullchain.pem /root/letsencryptauthorityx3.pem /root/isrgrootx1.pem /etc/letsencrypt/keys/0000_key-certbot.pem
+* `java -jar lib/ace.jar import_cert /etc/letsencrypt/live/<DOMAIN NAME REDACTED>/fullchain.pem /root/letsencryptauthorityx3.pem /root/isrgrootx1.pem /etc/letsencrypt/keys/0000_key-certbot.pem
 
 
 * `openssl pkcs12 -export -in /etc/letsencrypt/live/<DOMAIN NAME REDACTED>/cert.pem -inkey /etc/letsencrypt/keys/0000_key-certbot.pem -chain -CAfile /etc/letsencrypt/live/<DOMAIN NAME REDACTED>/chain.pem -name "<DOMAIN NAME REDACTED>" -out cert.p12`
