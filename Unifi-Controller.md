@@ -6,7 +6,11 @@
 
 # Certificates
 
-https://certbot.eff.org/lets-encrypt/debianjessie-other
+## Install Certbot client for Let's Encrypt
+
+**Instructions:** https://certbot.eff.org/lets-encrypt/debianjessie-other
+
+`apt-get install certbot`
 
 ```
 root@unifi-controller:~# certbot certonly
@@ -59,3 +63,17 @@ IMPORTANT NOTES:
 
 root@unifi-controller:~#
 ```
+
+
+
+# Inserting Let's Encrypt certificate into Unifi keystore
+
+* Download intermediate certificates
+** isrgrootx1.pem
+** letsencryptauthorityx3.pem
+* `cd /usr/lib/unifi/`
+* `java -jar lib/ace.jar import_cert /etc/letsencrypt/live/unifi-controller.kenley.tv/fullchain.pem /root/letsencryptauthorityx3.pem /root/isrgrootx1.pem /etc/letsencrypt/keys/0000_key-certbot.pem
+
+
+* `openssl pkcs12 -export -in /etc/letsencrypt/live/<DOMAIN NAME REDACTED>/cert.pem -inkey /etc/letsencrypt/keys/0000_key-certbot.pem -chain -CAfile /etc/letsencrypt/live/<DOMAIN NAME REDACTED>/chain.pem -name "<DOMAIN NAME REDACTED>" -out cert.p12`
+*  `keytool -importkeystore -srckeystore cert.p12 -srcstoretype PKCS12 -srcstorepass test -destkeystore keystore -deststorepass aircontrolenterprise -destkeypass aircontrolenterprise -alias <DOMAIN NAME REDACTED> -destalias unifi -trustcacerts`
